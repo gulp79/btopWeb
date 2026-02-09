@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.9.0",
+    "@hookform/resolvers": "^5.2.2",
     "@netlify/plugin-nextjs": "^5.15.7",
     "@next/swc-wasm-nodejs": "16.1.6",
     "@radix-ui/react-accordion": "^1.2.12",
